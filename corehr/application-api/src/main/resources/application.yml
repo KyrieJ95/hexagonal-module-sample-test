@@ -29,6 +29,10 @@ management:
       probes:
         enabled: true
 
+company:
+  repository:
+    impl: jdbc
+
 #### secrets
 ---
 

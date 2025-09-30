@@ -19,3 +19,6 @@ spring:
   liquibase:
     change-log: classpath:/db/changelog/db.changelog-initial-schema.yaml
 
+repository:
+  company:
+    impl: jdbc
